@@ -12,7 +12,6 @@ public class HomeController: Controller
 
     public IActionResult Tutor()
     {
-        // Write our code here
         return View();
     }
 }

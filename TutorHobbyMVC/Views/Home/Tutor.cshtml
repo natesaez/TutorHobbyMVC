@@ -2,3 +2,28 @@
     ViewData["Title"] = "Tutor Calculator";
 }
 
+<div class="container py-4">
+    <h2 class="mb-4">Tutoring Cost Calculator</h2>
+
+    <div class="mb-3">
+        <label for="hoursInput" class="form-label">Hours you need</label>
+        <input id="hoursInput" type="number" class="form-control" min="1" step="1" placeholder="Enter a positive number">
+        <div id="hoursError" class="text-danger mt-1 d-none">
+            Please enter a positive number of hours.
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label for="rateInput" class="form-label">Rate per hour</label>
+        <input id="rateInput" type="text" class="form-control" value="$25" readonly>
+    </div>
+
+    <button id="calcBtn" type="button" class="btn btn-primary mb-3"> Calculate Total </button>
+
+    <div class="mb-4">
+        <label for="totalOutput" class="form-label">Total</label>
+        <input id="totalOutput" type="text" class="form-control" readonly>
+    </div>
+
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary"> ← Back to Home </a>
+</div>
